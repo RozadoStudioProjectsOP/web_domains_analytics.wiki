@@ -1,5 +1,21 @@
 Welcome to the web_domains_analytics wiki!
 
+## Navigation Bar
+
+At the moment the app has a simple navigation bar which allows to navigate to register and login forms.
+
+![image](https://user-images.githubusercontent.com/83619015/235282909-eca1f439-9b3d-46b8-a4a8-1539b5c6af31.png)
+
+If the user is logged in the bar will show a logout button
+
+![image](https://user-images.githubusercontent.com/83619015/235282981-51d9f34f-f719-487c-bdf5-15e054f9e163.png)
+
+## Main page
+
+The main page is a simple menu with two buttons to Register and Login. This page should get more complex as the app develops.
+
+![image](https://user-images.githubusercontent.com/83619015/235283251-abb65934-1b59-487a-8c09-3c9d5e66fcc8.png)
+
 ## Scrape Domain
 The idea is for the user to be able to scrape more than one domain at the time and compare the results.
 At the moment the domain is fixed while we do more testing with the scraping code.

@@ -24,6 +24,8 @@ In the case the input URL already exists in the data base, it won't be necessary
 
 ![image](https://github.com/RozadoStudioProjectsOP/web_domains_analytics/assets/83619015/4591963a-1c67-47f1-92e3-fb90519b42fb)
 
+## Charts
+
 At the moment the data obtained is outputted in 3 different charts:
 - A word cloud that shows the most common words in the URL by size.
 

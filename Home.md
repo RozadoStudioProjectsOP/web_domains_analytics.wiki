@@ -12,20 +12,30 @@ If the user is logged in the bar will show a logout button
 
 ## Main page
 
-The main page is a simple menu with two buttons to Register and Login. This page should get more complex as the app develops.
+The main page is a simple menu with two buttons to Register and Login.
 
 ![image](https://user-images.githubusercontent.com/83619015/235283251-abb65934-1b59-487a-8c09-3c9d5e66fcc8.png)
 
 ## Scrape Domain
-The idea is for the user to be able to scrape more than one domain at the time and compare the results.
-At the moment the domain is fixed while we do more testing with the scraping code.
+After the user logs in, it will be redirected to the landing page. Here, the user can search for a web URL to be scraped and analyze the obtained data. 
 
-After the user logs in it will be redirected to the landing page. Here, the user can look for a word and check the total times that word is repeated in the web domain and also the frequency.
+The introduced URL will be passed to the backend and then processed by the scraper (this process could take a few minutes). The results will go the the database, and then imported to the front end.  
+In the case the input URL already exists in the data base, it won't be necessary to scrape it again. 
 
-![image](https://user-images.githubusercontent.com/83619015/235273791-6fa3b1dc-6e18-4bce-9477-c9158f746522.png)
+![image](https://github.com/RozadoStudioProjectsOP/web_domains_analytics/assets/83619015/4591963a-1c67-47f1-92e3-fb90519b42fb)
 
-At the moment there is also a histogram that will display the top 10 most common words in the domain.
+At the moment the data obtained is outputted in 3 different charts:
+- A word cloud that shows the most common words in the URL by size.
 
-![image](https://user-images.githubusercontent.com/83619015/235273898-b5cb275e-8c0c-4bb9-9da0-53c5c86527b4.png)
+![image](https://github.com/RozadoStudioProjectsOP/web_domains_analytics/assets/83619015/64a9febe-938b-41cc-8df6-457b79b75e61)
+
+- A histogram that shows the top 10 words, bigrams and trigrams.
+
+![image](https://github.com/RozadoStudioProjectsOP/web_domains_analytics/assets/83619015/aea1b8c0-e45b-4e83-a956-2c400844b221)
+
+- A radar chart that shows the sentiment analyzed from the URL words.
+
+![image](https://github.com/RozadoStudioProjectsOP/web_domains_analytics/assets/83619015/7e5b2f53-b4b2-4229-802f-f838da436061)
+ 
 
  

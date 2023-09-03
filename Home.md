@@ -27,11 +27,11 @@ In the case the input URL already exists in the data base, it won't be necessary
 ## Charts
 
 At the moment the data obtained is outputted in 3 different charts:
-- A word cloud that shows the most common words in the URL by size.
+- A pie chart that shows a classification of the URL's common topics.
 
-![image](https://github.com/RozadoStudioProjectsOP/web_domains_analytics/assets/83619015/64a9febe-938b-41cc-8df6-457b79b75e61)
+![image](https://github.com/RozadoStudioProjectsOP/web_domains_analytics/assets/83619015/99110a9d-a73f-423a-b103-4d3e4018a34a)
 
-- A histogram that shows the top 10 words, bigrams and trigrams.
+- A histogram that shows the top 10 words, bigrams, trigrams and Name Entities.
 
 ![image](https://github.com/RozadoStudioProjectsOP/web_domains_analytics/assets/83619015/aea1b8c0-e45b-4e83-a956-2c400844b221)
 
